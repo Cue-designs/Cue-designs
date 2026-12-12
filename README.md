@@ -6,7 +6,7 @@
 <h1 align="center">Hi there 👋, I'm Emmanuel (Cue-designs)</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Software+Engineer;Front-End+Developer;UI%2FUX+Designer;React+%26+Next.js+Specialist;Full-Stack+with+Next.js+%26+Spring+Boot;Building+Vendi+for+Benin;Building+Secure+E-commerce+for+Benin;Shipping+Tested%2C+Bilingual+Products;Always+Learning+%26+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Software+Engineer;Front-End+Developer;UI%2FUX+Designer;React+%26+Next.js+Specialist;Full-Stack+with+Next.js+%26+Spring+Boot;Building+Vendi+for+Benin;Building+Secure+E-commerce+for+Benin;Building+Booking+%26+Ticketing+Platforms;Shipping+Tested%2C+Bilingual+Products;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -24,6 +24,8 @@ Lately I've been taking products end to end: designing the interface, building t
 
 I've also built a **bilingual (French/English) luxury footwear e-commerce platform** for the Benin market, with real online payments, delivery zones, invoices and an admin workspace. Before it can go live, it has to pass a **24-test release gate** covering payments, stock, delivery, emails and admin security. A test that wasn't run, or couldn't be run, never counts as passed.
 
+I'm also building a **multi-business booking, events and ticketing platform** for creative professionals such as DJs, MCs, photographers, tour guides and event organisers. Each business gets its own branded website and installable app, with bookings, QR tickets, staff roles, private client deliveries and push notifications in one workspace. It runs on Netlify and Supabase on a **$0 hosting budget**.
+
 <table>
   <tr>
     <td valign="top" width="50%">
@@ -32,6 +34,8 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
         <li>🔭 <b>Working on:</b> Responsive web apps, UI tools, and school portal components.</li>
         <li>🚀 <b>Building:</b> <a href="#-spotlight-vendi">Vendi</a>, a mobile data platform for Benin with naira and CFA payments.</li>
         <li>🛍️ <b>Shipping:</b> <a href="#-spotlight-luxury-footwear-e-commerce">a luxury footwear e-commerce platform</a> with FedaPay payments, tested end to end in the payment sandbox before going live.</li>
+        <li>🎫 <b>Building:</b> <a href="#-spotlight-multi-business-booking--ticketing-platform">a multi-business booking & ticketing platform</a> where every business gets its own website, app and QR tickets.</li>
+        <li>🔑 <b>Recently shipped:</b> Google sign-in, a cookie consent banner with a real "Reject" choice, admin-only workspace creation with a "Request a workspace" flow, and plain-language error messages.</li>
         <li>🌱 <b>Learning:</b> Advanced Next.js, Supabase, and Modern State Management.</li>
         <li>📊 <b>Also exploring:</b> Accessible data visualization, CSS 3D and motion design, and Spring Boot APIs.</li>
         <li>🧪 <b>Practising:</b> Release testing with Playwright, payment-webhook security and safe database migrations.</li>
@@ -45,6 +49,8 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
         <li>💳 <b>Fintech for West Africa:</b> Naira and CFA payments, mobile money, OPay and Moniepoint.</li>
         <li>🛒 <b>E-commerce done right:</b> FedaPay, webhook signatures, idempotent payments, stock reservations and no overselling.</li>
         <li>🌍 <b>Bilingual products:</b> French-first sites where every page is fully French or fully English.</li>
+        <li>🎟️ <b>Events & ticketing:</b> QR check-in, capacity reservations, booking calendars that can't double-book, and installable PWAs.</li>
+        <li>🏢 <b>Multi-tenant apps:</b> one codebase, many branded businesses, each on its own subdomain.</li>
         <li>🤔 <b>Seeking advice:</b> Scaling full-stack apps & robust backend API design.</li>
         <li>⚡ <b>Fun fact:</b> I love pairing clean, tested code with a killer Spotify playlist!</li>
       </ul>
@@ -62,6 +68,8 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
@@ -72,6 +80,8 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
 
 **Backend, Databases & Core** <br/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -85,6 +95,9 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
 <img src="https://img.shields.io/badge/Google%20OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 <img src="https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase%20Storage-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" />
+<img src="https://img.shields.io/badge/Web%20Push-5A0FC8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Helmet-000000?style=for-the-badge&logoColor=white" />
 
 **Testing & Quality** <br/>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white" />
@@ -97,6 +110,7 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+<img src="https://img.shields.io/badge/Netlify%20Functions-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 
@@ -109,6 +123,7 @@ I've also built a **bilingual (French/English) luxury footwear e-commerce platfo
 |---|---|---|
 | ⚡ **Vendi** | Buy MTN, Moov Africa and Celtiis data for any phone number in Benin, paid in naira or CFA. Next.js front end, Spring Boot API, admin analytics. | [Read the spotlight](#-spotlight-vendi) (private repo) |
 | 👠 **Luxury Footwear E-commerce** | Bilingual French/English online boutique for Benin: FedaPay payments checked on the server, delivery zones and pickup, PDF invoices, admin roles and an audit log, gated by 24 release tests. | [Read the spotlight](#-spotlight-luxury-footwear-e-commerce) (private repo) |
+| 🎫 **Multi-Business Booking & Ticketing Platform** | One platform where each creative business (DJs, MCs, photographers, tour guides, organisers and more) gets its own branded website and installable app, with bookings, QR tickets, staff roles, client deliveries and push notifications. | [Read the spotlight](#-spotlight-multi-business-booking--ticketing-platform) (private repo) |
 | 🌐 **DevByte Community Website** | Driving the frontend architecture and collaborative open-source effort for a developer community platform. | [View Repo](https://github.com/DevByte-Community/Community-Website-Frontend) |
 | 🏗️ **Community Web Frontend** | My personal branch and dedicated contributions to the DevByte Community frontend infrastructure. | [View Repo](https://github.com/Cue-designs/Community-Website-Frontend-cue-designs) |
 | 📱 **Responsive First Web** | A highly optimized, mobile-first web application showcasing modern responsive design principles. | [View Repo](https://github.com/Cue-designs/responsive-first-web) |
@@ -235,6 +250,79 @@ A luxury shoe and leather-goods house needed more than a nice-looking shop. Cust
 
 ---
 
+## 🎫 Spotlight: Multi-Business Booking & Ticketing Platform
+
+**One platform, many creative businesses: each with its own branded website, installable app, bookings and QR tickets.**
+
+DJs, MCs, photographers, videographers, tour guides, comedians, musicians, content creators, promoters and event organisers all need the same basics: a professional website, a way to take bookings, a way to sell tickets and a way to get paid. They also work very differently. A DJ leads with mixes, a photographer with albums, a tour guide with departures. I built a single platform that gives each business its own site and app, shaped around its profession, with the whole business run from one workspace.
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🎟️ For visitors & clients</h3>
+      <ul>
+        <li>A <b>branded website and installable app (PWA)</b> for every business, on its own subdomain, with its own name, colours and home-screen icon.</li>
+        <li>Book a service with contact details and questions specific to that service. Payment instructions only appear after the business accepts the date.</li>
+        <li>Pay by bank transfer or mobile money and upload a screenshot. A screenshot <b>never</b> marks a payment as received on its own: the business confirms it.</li>
+        <li><b>Free and paid tickets</b> with unique QR codes, retrieved through a private link. No account needed.</li>
+        <li>Event announcements and automatic reminders within 24 hours of an event, through Web Push notifications.</li>
+        <li>Private client galleries and film reviews: pick favourites, leave feedback, request changes and give final approval.</li>
+        <li>A cookie consent banner where <b>"Reject optional" is as easy as "Accept optional"</b>.</li>
+        <li>Sign in with <b>Google</b> or email, or use a public account without owning a business workspace.</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🛠️ For businesses & admins</h3>
+      <ul>
+        <li><b>Ten professions</b>, each with its own tools: audio tracks for DJs, albums and private galleries for photographers, itineraries and departures for tour guides, checklists and run of show for organisers.</li>
+        <li>A <b>branding studio</b> that builds a full, readable colour system from one accent colour, in light or dark, with a preview before saving.</li>
+        <li><b>Staff invitations</b> with fine-grained permissions (bookings, payments, events, check-in, content and more). Removing access takes effect on the next request.</li>
+        <li><b>QR check-in</b> with a phone camera or an image. A ticket that was already used is rejected.</li>
+        <li>Brand partnership slots for images, flyers and video, with scheduling and priority. They never appear on booking, checkout or ticket pages.</li>
+        <li>Only administrators can create workspaces. Signed-in users can send a <b>"Request a workspace"</b> to the admin inbox.</li>
+        <li>Platform administration: feature switches, verification, suspension, plans, recurring invoices and billing holds. Billing starts switched off.</li>
+        <li>Honest insights: device activity, installs, notification subscribers, tickets and verified receipts by currency, clearly labelled as signals rather than exact headcounts.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+**🔧 Under the hood**
+- **Front end:** React 19, Vite 7 and React Router 7, with a shared theme module so the website, the workspace and the app manifest all follow the saved brand.
+- **Back end:** Express 5 on Node.js 24, Zod validation, Helmet security headers, bcrypt password hashing, `sharp` image processing, and QR generation (`qrcode`) and scanning (`jsQR`).
+- **Data & hosting:** PostgreSQL and Storage on Supabase, served through Netlify Functions using an adapter that keeps Express routing, cookies and permission checks intact. A scheduled function runs reminders, retry jobs and billing. **Total hosting budget: $0.**
+- **No double-booking, no overselling:** capacity is reserved in a single database transaction, unpaid orders hold tickets for 30 minutes, overlapping bookings and tour departures are rejected, and job leases stop a notification being sent twice across serverless instances.
+- **Files:** uploads go straight to signed, size-limited private buckets and are checked before publishing. Payment proofs and client files are served through 60-second signed links and never stored in the app's offline cache.
+- **Access control:** a route-level gate for admin and business workspaces, permissions checked by the server on every request, and Google sign-in through OAuth.
+- **Multi-tenant:** wildcard subdomains give each business a separate origin, storage and app install. Custom domains are verified with a DNS TXT record.
+- **Notifications:** encrypted Web Push with VAPID keys, retries and removal of expired subscriptions. Live updates use Server-Sent Events locally and refresh every 15 seconds on serverless.
+- **Offline:** a branded offline page, cached static files, and an update notice the user controls, so unsaved work isn't interrupted.
+
+**🧪 How it's tested**
+- Node test runner suites for the API, sign-in, hosting, professions, site flow and cloud storage.
+- **Playwright** browser tests for end-to-end flows, cookie consent, each profession's tools, the site flow and the overall experience.
+- Lint fixed across the whole front end before deployment, and errors rewritten so people see a clear message instead of a technical one.
+
+*Status: set up for production on Netlify and Supabase, with the first business configured and platform billing switched off until launch.*
+
+<p>
+  <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite%207-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/React%20Router%207-CA4245?style=flat-square&logo=reactrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express%205-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js%2024-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20OAuth-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+---
+
 ## 🧪 How I Build
 - 🎨 **Design first, then code:** design tokens and shared components, so every screen stays consistent.
 - ♿ **Accessible by default:** checked color contrast, visible keyboard focus, screen-reader labels and reduced-motion support.
@@ -246,6 +334,11 @@ A luxury shoe and leather-goods house needed more than a nice-looking shop. Cust
 - 💳 **Never trust the browser with money:** payments are confirmed by the server with the provider, and handled once even when the same event arrives twice.
 - 🌍 **Truly bilingual:** pages are fully French or fully English, verified by crawling the whole site in both languages.
 - 🗄️ **Careful with data:** versioned migrations, tested backup and restore, and a dry run before any production database change.
+- 🏢 **Multi-tenant by design:** every business is separated by its own origin, and permissions are checked on every request, not just hidden in the UI.
+- 🍪 **Privacy you can actually refuse:** optional cookies and tracking stay off until a visitor accepts, and rejecting takes one click.
+- 💬 **Errors people understand:** a failed request explains what happened and what to do next, instead of showing a technical message.
+- 💸 **Lean infrastructure:** serverless functions and managed Postgres can run a full product on a $0 hosting budget.
+- 🔒 **Private stays private:** payment proofs and client files sit in private storage behind short-lived signed links, outside the offline cache.
 
 ---
 
@@ -285,6 +378,7 @@ A luxury shoe and leather-goods house needed more than a nice-looking shop. Cust
         <li>🧩 <b>Collaboration:</b> Actively seeking partnership and learning opportunities.</li>
         <li>🌍 <b>Local impact:</b> Building products that solve everyday problems for people in West Africa.</li>
         <li>🏆 <b>Trust:</b> Building software that businesses can rely on with their customers' money.</li>
+        <li>🎤 <b>Creatives:</b> Giving DJs, MCs, photographers and event makers the same professional tools big companies have.</li>
       </ul>
     </td>
     <td valign="top" width="50%" align="center">
