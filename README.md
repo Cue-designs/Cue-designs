@@ -218,7 +218,7 @@ Nigerian students in Benin often need two trips to get online: one to change nai
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-taupe-kappa-70.vercel.app/api?username=Cue-designs&show_icons=true&theme=radical&bg_color=0D1117&border_color=30363D" width="48%" />
+ <img src="https://github-readme-stats-taupe-kappa-70.vercel.app/api?username=Cue-designs&show_icons=true&commits_year=2026&count_private=true&show=reviews,discussions_started,prs_merged,prs_merged_percentage&theme=radical&bg_color=0D1117&border_color=30363D" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cue-designs&theme=tokyonight&background=0D1117&border=30363D" width="48%" />
 </p>
 
